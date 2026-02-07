@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b0f1a" />
+  <title>Saifi Raza — Graphic Designer</title>
+  <meta name="description"
+    content="A unique graphic designer portfolio website showcasing brand identity, posters, and UI work." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fraunces:opsz,wght@9..144,300;9..144,600;9..144,700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="topbar" data-elevate>
+    <div class="container topbar__inner">
+      <a class="brand" href="#home" aria-label="Go to top">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__text">Saifi Raza</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false"
+          aria-controls="nav-links">
+          <span aria-hidden="true" class="nav__icon"></span>
+        </button>
+
+        <div class="nav__links" id="nav-links">
+          <a class="nav__link" href="#work" data-nav>Work</a>
+          <a class="nav__link" href="#skills" data-nav>Skills</a>
+          <a class="nav__link" href="#about" data-nav>About</a>
+          <a class="nav__link" href="#contact" data-nav>Contact</a>
+          <button class="chip" type="button" data-theme-toggle aria-label="Toggle theme">
+            <span class="chip__dot" aria-hidden="true"></span>
+            <span class="chip__text">Theme</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="home" aria-label="Introduction">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="mesh"></div>
+        <div class="grain"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="kicker">Graphic Designer • Brand Identity • Visual Systems</p>
+          <h1 class="headline">
+            I design
+            <span class="headline__swap" data-swap>
+              <span class="headline__word is-active">bold brands</span>
+              <span class="headline__word">clean layouts</span>
+              <span class="headline__word">poster energy</span>
+              <span class="headline__word">UI polish</span>
+            </span>
+            that feel alive.
+          </h1>
+          <p class="lede">
+            I’m Saifi Raza, a graphic designer focused on high-contrast visuals, typography, and systems that scale across
+            print + digital.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#work">View Projects</a>
+            <a class="btn btn--ghost" href="#contact">Let’s Collaborate</a>
+          </div>
+
+          <div class="hero__meta" aria-label="Quick stats">
+            <div class="stat">
+              <div class="stat__num">30+</div>
+              <div class="stat__label">Project concepts</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">6</div>
+              <div class="stat__label">Brand systems</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">4</div>
+              <div class="stat__label">Years designing</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-label="Selected work">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Selected Work</h2>
+          <p class="section__sub">A few projects that show range: brand systems, typography, and UI-ready visuals.</p>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="Project filters">
+          <button class="filter is-active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter" type="button" data-filter="brand" role="tab" aria-selected="false">Brand</button>
+          <button class="filter" type="button" data-filter="print" role="tab" aria-selected="false">Print</button>
+          <button class="filter" type="button" data-filter="ui" role="tab" aria-selected="false">UI</button>
+        </div>
+
+        <div class="grid" data-grid>
+          <article class="project" data-tags="print" data-project="menu" tabindex="0">
+            <div class="project__media">
+              <img class="project__img" src="projectss/menu.png" alt="Menu design project" loading="lazy" />
+              <div class="project__overlay" aria-hidden="true"></div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Menu Design</h3>
+              <p class="project__desc">Clean layout with strong hierarchy.</p>
+              <div class="pillrow">
+                <span class="pill">Print</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-tags="print" data-project="pizza" tabindex="0">
+            <div class="project__media">
+              <img class="project__img" src="projectss/pizza.png" alt="Pizza design project" loading="lazy" />
+              <div class="project__overlay" aria-hidden="true"></div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Pizza Poster</h3>
+              <p class="project__desc">Bold composition for food branding.</p>
+              <div class="pillrow">
+                <span class="pill">Print</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-tags="brand" data-project="beautysalon" tabindex="0">
+            <div class="project__media">
+              <img class="project__img" src="projectss/beautysalon.png" alt="Beauty salon design project" loading="lazy" />
+              <div class="project__overlay" aria-hidden="true"></div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Beauty Salon Post</h3>
+              <p class="project__desc">Elegant visuals with modern spacing.</p>
+              <div class="pillrow">
+                <span class="pill">Brand</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-tags="brand" data-project="realestate" tabindex="0">
+            <div class="project__media">
+              <img class="project__img"
+                src="projectss/Teal%20and%20White%20Modern%20Real%20Estate%20Instagram%20Post.png"
+                alt="Real estate Instagram post design" loading="lazy" />
+              <div class="project__overlay" aria-hidden="true"></div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Real Estate IG Post</h3>
+              <p class="project__desc">Clean grid, strong CTA, modern palette.</p>
+              <div class="pillrow">
+                <span class="pill">Brand</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-tags="brand" data-project="realestate2" tabindex="0">
+            <div class="project__media">
+              <img class="project__img"
+                src="projectss/Teal%20and%20White%20Modern%20Real%20Estate%20Instagram%20Post%20%282%29.png"
+                alt="Real estate Instagram post alternative design" loading="lazy" />
+              <div class="project__overlay" aria-hidden="true"></div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Real Estate Post (Alt)</h3>
+              <p class="project__desc">Variant layout with modular spacing.</p>
+              <div class="pillrow">
+                <span class="pill">Brand</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-tags="brand" data-project="openadmission" tabindex="0">
+            <div class="project__media">
+              <img class="project__img" src="projectss/openadmisson.jpg" alt="Open admission design" loading="lazy" />
+              <div class="project__overlay" aria-hidden="true"></div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Open Admission</h3>
+              <p class="project__desc">Campaign-style layout with clear info flow.</p>
+              <div class="pillrow">
+                <span class="pill">Brand</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-tags="print" data-project="backtoschool" tabindex="0">
+            <div class="project__media">
+              <img class="project__img" src="projectss/Yellow%20Blue%20Simple%20Back%20To%20School%20Banner.png"
+                alt="Back to school banner design" loading="lazy" />
+              <div class="project__overlay" aria-hidden="true"></div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Back To School Banner</h3>
+              <p class="project__desc">Banner format with clear messaging.</p>
+              <div class="pillrow">
+                <span class="pill">Print</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-label="Skills">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Skills</h2>
+          <p class="section__sub">A practical toolkit: concept → system → final assets. Built for real production.</p>
+        </div>
+
+        <div class="skills">
+          <div class="skill">
+            <div class="skill__row">
+              <h3 class="skill__name">Brand Identity</h3>
+              <span class="skill__val">90%</span>
+            </div>
+            <div class="meter" role="meter" aria-label="Brand Identity" aria-valuemin="0" aria-valuemax="100"
+              aria-valuenow="90">
+              <span class="meter__bar" style="--v: 90"></span>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill__row">
+              <h3 class="skill__name">Typography</h3>
+              <span class="skill__val">92%</span>
+            </div>
+            <div class="meter" role="meter" aria-label="Typography" aria-valuemin="0" aria-valuemax="100"
+              aria-valuenow="92">
+              <span class="meter__bar" style="--v: 92"></span>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill__row">
+              <h3 class="skill__name">Poster / Print Design</h3>
+              <span class="skill__val">86%</span>
+            </div>
+            <div class="meter" role="meter" aria-label="Poster and Print" aria-valuemin="0" aria-valuemax="100"
+              aria-valuenow="86">
+              <span class="meter__bar" style="--v: 86"></span>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill__row">
+              <h3 class="skill__name">UI Visual Design</h3>
+              <span class="skill__val">80%</span>
+            </div>
+            <div class="meter" role="meter" aria-label="UI Visual Design" aria-valuemin="0" aria-valuemax="100"
+              aria-valuenow="80">
+              <span class="meter__bar" style="--v: 80"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tools" aria-label="Tools">
+          <span class="tool">Adobe Photoshop</span>
+          <span class="tool">Adobe Illustrator</span>
+          <span class="tool">InDesign</span>
+          <span class="tool">Figma</span>
+          <span class="tool">After Effects</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-label="About">
+      <div class="container about">
+        <div class="about__left">
+          <h2 class="section__title">About</h2>
+          <p class="about__copy">
+            I build visual identities that are sharp, flexible, and memorable. My process blends concepting, strong
+            grids, and typography-first decisions.
+          </p>
+          <p class="about__copy">
+            If you want a brand that feels premium without losing personality, I’m your designer.
+          </p>
+
+          <div class="about__points" role="list">
+            <div class="point" role="listitem">
+              <div class="point__k">Strength</div>
+              <div class="point__v">Visual systems + consistency</div>
+            </div>
+            <div class="point" role="listitem">
+              <div class="point__k">Style</div>
+              <div class="point__v">Clean grids, bold contrast</div>
+            </div>
+            <div class="point" role="listitem">
+              <div class="point__k">Deliverables</div>
+              <div class="point__v">Brand kit, templates, assets</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-label="Contact">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Let’s build something sharp</h2>
+          <p class="section__sub">Tell me what you’re making, and I’ll reply with a simple next step.</p>
+        </div>
+
+        <div class="contact">
+          <div class="form" aria-label="Call">
+            <div class="form__row">
+              <a class="btn btn--primary" href="tel:+917977206560">Call Now +91 7977206560</a>
+              <p class="form__hint">Tap to call directly.</p>
+            </div>
+          </div>
+
+          <aside class="contact__side" aria-label="Contact details">
+            <div class="callout callout--alt">
+              <h3 class="callout__title">What I deliver</h3>
+              <p class="callout__text">Logo suite, color + type system, templates, and export-ready assets.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© <span id="year"></span> Saifi Raza. Built for showcasing design work.</p>
+      <a class="to-top" href="#home" aria-label="Back to top">Back to top</a>
+    </div>
+  </footer>
+
+  <dialog class="modal" data-modal>
+    <div class="modal__inner" role="document">
+      <button class="modal__close" type="button" aria-label="Close" data-close">×</button>
+      <div class="modal__header">
+        <div class="modal__tag" id="modal-tag">Case Study</div>
+        <h3 class="modal__title" id="modal-title">Project Title</h3>
+        <p class="modal__sub" id="modal-sub">Short summary goes here.</p>
+      </div>
+      <div class="modal__content" id="modal-content"></div>
+      <div class="modal__actions">
+        <button class="btn btn--ghost" type="button" data-close>Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
